@@ -8,7 +8,6 @@ public class LL {
 
          JFrame frame = new JFrame("My Project Window");
 
-        // Set size (width=900, height=900)
         frame.setSize(900, 900);
 
         // Close program when window is closed
